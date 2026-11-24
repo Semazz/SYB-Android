@@ -16,7 +16,7 @@ SYB - клиент для подключения к серверам, котор
 
 ## Лицензия
 
-Исходный код SYB распространяется по лицензии GNU GPL v3. Права на название и логотип SYB принадлежат разработчику. Компоненты сторонних авторов распространяются по своим лицензиям, их список есть в репозитории.
+SYB лицензируется по [GNU GPL v3](../LICENSE). В этом репозитории опубликованы сборки APK и документация. Исходный код SYB здесь не размещён. Права на название и логотип SYB принадлежат разработчику. Компоненты сторонних авторов распространяются по своим лицензиям, их список есть в репозитории.
 
 ## Отказ от гарантий
 
@@ -54,7 +54,7 @@ SYB is a client for connecting to servers that you add yourself (by link, QR cod
 
 ## License
 
-SYB's source code is distributed under the GNU GPL v3. The SYB name and logo belong to the developer. Third-party components are distributed under their own licenses, listed in the repository.
+SYB is licensed under the [GNU GPL v3](../LICENSE). This repository hosts APK builds and documentation. The SYB source code is not hosted here. The SYB name and logo belong to the developer. Third-party components are distributed under their own licenses, listed in the repository.
 
 ## No warranty
 
